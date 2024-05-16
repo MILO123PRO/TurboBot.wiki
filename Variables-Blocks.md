@@ -1,4 +1,4 @@
-# Variables
+# Variable Blocks
 Currently there are 11 variables:
 1. Author's Avatar
 2. Author's banner
