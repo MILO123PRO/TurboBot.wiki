@@ -10,6 +10,7 @@ Currently there are 11 variables:
 9. DM to ID: (  )
 10. message
 11. New Line
+12. List roles on Guild ID: (  ) Array? <  >
 
 # Author's Avatar
 ![block_16_5_2024-22_59_14](https://github.com/MILO123PRO/TurboBot/assets/64213421/93f68d94-e097-47ac-af7b-4e41478fe034)
@@ -110,3 +111,16 @@ This block isnt made to return something, its made to be used in join blocks to 
 Example:
 
 ![image](https://github.com/MILO123PRO/TurboBot/assets/64213421/7ad482bf-8beb-4cb8-8507-84311460f4c3)
+
+# List roles on Guild ID: (  ) Array? <  >
+![block_16_5_2024-23_30_13](https://github.com/MILO123PRO/TurboBot/assets/64213421/6d3a9399-fa41-41de-b0b2-9066d2784ca7)
+
+Examples:
+
+Array: False
+
+![image](https://github.com/MILO123PRO/TurboBot/assets/64213421/fa0c4d3f-ca9f-40ab-b144-750a14a2d7a9)
+
+Array: True
+
+![image](https://github.com/MILO123PRO/TurboBot/assets/64213421/54ecdafe-2b03-4a18-8e7f-1bb6be6e2c3f)
