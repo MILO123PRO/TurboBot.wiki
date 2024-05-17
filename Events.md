@@ -10,4 +10,4 @@ GUILD_DELETE event lets you execute code when the bot leaves/gets kicked from a 
 
 This example will log into the Debugger "Bot left/was removed from a guild." every time the event gets triggered.
 
-## There are more, I will add them when I have time.
+### There are more, I will add them when I have time.
