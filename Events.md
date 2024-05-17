@@ -1,2 +1,13 @@
-# Events will come soon! Stay tuned!
-# They may come tomorrow, 17/05/2024 but I may take more time.
+# READY
+READY event lets you execute code when the bot starts, here is an example:
+
+![block_17_5_2024-20_14_34](https://github.com/MILO123PRO/TurboBot/assets/64213421/d1790f8f-19e3-4e21-bf4c-332cfa29585c)
+
+This example will send to an specific Channel ID "Bot Started!" every time the bot starts!
+# GUILD_DELETE
+GUILD_DELETE event lets you execute code when the bot leaves/gets kicked from a server, here is an example:
+![block_17_5_2024-20_19_04](https://github.com/MILO123PRO/TurboBot/assets/64213421/6b27adf9-a9a0-4e0e-b5ce-c8421798f181)
+
+This example will log into the Debugger "Bot left/was removed from a guild." every time the event gets triggered.
+
+## There are more, I will add them when I have time.
