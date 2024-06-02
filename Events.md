@@ -19,4 +19,4 @@ This example will log into the Debugger "Bot left/was removed from a guild." eve
 INTERACTION_CREATE event is intended for [slash commands](https://github.com/MILO123PRO/TurboBot/wiki/Slash-Commands).
 ![block_6_2_2024-11 06 06 AM](https://github.com/MILO123PRO/TurboBot/assets/64213421/dd48e317-1810-4722-8706-967a2c2522d9)
 
-# There are more, I will add them when I have time.
+# I only added the events that i have tested and got working but probably there are more, you can check them all [here](https://discord.com/developers/docs/topics/gateway-events#receive-events). Don't put for example **Ready**, put **READY**.
