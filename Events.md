@@ -9,5 +9,8 @@ GUILD_DELETE event lets you execute code when the bot leaves/gets kicked from a 
 ![block_17_5_2024-20_19_04](https://github.com/MILO123PRO/TurboBot/assets/64213421/6b27adf9-a9a0-4e0e-b5ce-c8421798f181)
 
 This example will log into the Debugger "Bot left/was removed from a guild." every time the event gets triggered.
+# INTERACTION_CREATE
+INTERACTION_CREATE event is intended for [slash commands](https://github.com/MILO123PRO/TurboBot/wiki/Slash-Commands).
+![block_6_2_2024-11 06 06 AM](https://github.com/MILO123PRO/TurboBot/assets/64213421/dd48e317-1810-4722-8706-967a2c2522d9)
 
 # There are more, I will add them when I have time.
